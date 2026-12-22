@@ -25,8 +25,3 @@ Za zamišljenu malu tvrtku izveli smo strategiju sigurnosnog kopiranja na tri vi
 | [skripte](skripte) | sve Python i Bash skripte korištene u projektu |
 | [konfiguracija](konfiguracija) | ključni dijelovi konfiguracije (Bacula, PKI ključevi, SSH, Postfix, cron) |
 | [snimke-zaslona](snimke-zaslona) | snimke zaslona iz virtualnih strojeva kao dokaz rada i testova |
-
-
-## Napomena
-
-- Lozinke, GPG ključevi i privatni PKI ključevi nisu u repozitoriju!
