@@ -1,4 +1,3 @@
-# Izrada kljuceva za Bacula PKI (client, u /etc/bacula)
 openssl genrsa -out client-fd.key 2048
 openssl req -new -x509 -key client-fd.key -out client-fd.cert -days 3650 -subj "/CN=client-fd/O=Firma d.o.o."
 cat client-fd.key client-fd.cert > client-fd.pem
