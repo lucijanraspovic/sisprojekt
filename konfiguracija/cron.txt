@@ -1,0 +1,5 @@
+# /etc/cron.d/backup-provjera (client)
+0 2 * * * root /usr/bin/python3 /usr/local/bin/backup-provjera.py > /dev/null 2>&1
+
+# /etc/cron.d/test-oporavka (test-server)
+0 4 * * 0 root /usr/bin/python3 /usr/local/bin/test-oporavka.py > /dev/null 2>&1

@@ -1,0 +1,2 @@
+# Postfix na backup-serveru prima postu samo lokalno
+postconf -e "inet_interfaces = loopback-only"
